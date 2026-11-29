@@ -165,11 +165,11 @@ export const content: SiteContent = {
       label: 'Building',
       entries: [
         { title: 'Goal-conditioned PASTE', url: 'https://github.com/xyleus1/Acephale' },
-        { title: 'Scale-Equivariant / Affine RoPE' },
-        { title: 'Shared-context management for agent swarms' },
         { title: 'RL to world first WoW raids', url: 'https://github.com/xyleus1/uldir-bench' },
         { title: 'Physics experts for VPP2', url: 'https://github.com/xyleus1/physics-experts' },
         { title: 'Scalar action optimization in pi0.5', url: 'https://github.com/xyleus1/scalar-pi' },
+        { title: 'Scale-Equivariant / Affine RoPE' },
+        { title: 'Shared-context management for agent swarms' },
       ],
     },
   ],

@@ -36,10 +36,10 @@ home link. Each section has a Home link, heading, and its content on the left.
 External and email links remain ordinary links. There is no backend, account,
 analytics, or CMS.
 
-Building lists Goal-conditioned PASTE (Acephale), Scale-Equivariant / Affine RoPE,
-Shared-context management for agent swarms, RL to world first WoW raids
-(uldir-bench), Physics experts for VPP2 (physics-experts), and Scalar action
-optimization in pi0.5 (scalar-pi). The four linked projects point to their
+Building lists Goal-conditioned PASTE (Acephale), RL to world first WoW raids
+(uldir-bench), Physics experts for VPP2 (physics-experts), Scalar action
+optimization in pi0.5 (scalar-pi), Scale-Equivariant / Affine RoPE, and
+Shared-context management for agent swarms. The four linked projects point to their
 repositories on GitHub. Compute tray power flow is no longer listed.
 
 Enjoying groups Movies, Shows, Podcasts, and Websites in that order under bold
