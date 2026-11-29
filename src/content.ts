@@ -153,9 +153,9 @@ export const content: SiteContent = {
       label: 'Writing',
       entries: [
         { title: memoryArticle.title, url: memoryArticle.path },
+        { title: 'How to make robots scale like software', url: 'https://runbeforeyouwalk.com' },
         { title: 'Metals' },
         { title: 'AI for chip design' },
-        { title: 'How to make robots scale like software' },
         { title: 'The end-state of human-computer interaction' },
         { title: 'More to come...' },
       ],
