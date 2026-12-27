@@ -109,6 +109,7 @@ export const content: SiteContent = {
             { title: 'Extropy', url: 'https://lists.extropy.org/pipermail/extropy-chat/' },
             { title: 'Slate Star Codex', url: 'https://slatestarcodex.com/' },
             { title: 'Typememetics Institute', url: 'https://www.typememetics.institute/' },
+            { title: 'Spires', url: 'https://diffractionscollective.com/spires/' },
           ],
         },
       ],
